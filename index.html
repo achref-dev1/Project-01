@@ -1,0 +1,190 @@
+<!DOCTYPE html>
+<html>
+  <head>
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<title>Project Certification</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <div class="container">
+      <header class="header">
+        <h1 id="title" class="text-center">Travel Survey Form</h1>
+        <p id="description" class="description text-center">
+          We'd love to hear about your dream travel destinations!
+        </p>
+      </header>
+      <form id="survey-form">
+        <div class="form-group">
+          <label id="name-label" for="name">Name</label>
+          <input
+            type="text"
+            name="name"
+            id="name"
+            class="form-control"
+            placeholder="Enter your name"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label id="email-label" for="email">Email</label>
+          <input
+            type="email"
+            name="email"
+            id="email"
+            class="form-control"
+            placeholder="Enter your Email"
+            required
+          />
+        </div>
+        <div class="form-group">
+          <label id="number-label" for="number"
+            >Age<span class="clue">(optional)</span></label
+          >
+          <input
+            type="number"
+            name="age"
+            id="number"
+            min="10"
+            max="99"
+            class="form-control"
+            placeholder="Age"
+          />
+        </div>
+        <div class="form-group">
+          <p>Which continent is your favorite to visit?</p>
+          <select id="dropdown" name="continent" class="form-control" required>
+            <option disabled selected value>Select a continent</option>
+            <option value="europe">Europe</option>
+            <option value="asia">Asia</option>
+            <option value="north-america">North America</option>
+            <option value="south-america">South America</option>
+            <option value="africa">Africa</option>
+            <option value="oceania">Oceania</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <p>Have you traveled internationally in the last 5 years?</p>
+          <label>
+            <input
+              name="travel-experience"
+              value="yes"
+              type="radio"
+              class="input-radio"
+              checked
+            />Yes</label
+          >
+          <label>
+            <input
+              name="travel-experience"
+              value="no"
+              type="radio"
+              class="input-radio"
+            />No</label
+          >
+
+          <label
+            ><input
+              name="travel-experience"
+              value="plan-to"
+              type="radio"
+              class="input-radio"
+            />Plan to soon</label
+          >
+        </div>
+
+        <div class="form-group">
+          <p>What type of travel do you enjoy most?</p>
+          <select id="most-like" name="travelType" class="form-control" required>
+            <option disabled selected value>Select an option</option>
+            <option value="adventure">Adventure Travel</option>
+            <option value="relaxation">Relaxation/Beach</option>
+            <option value="cultural">Cultural Immersion</option>
+            <option value="city-break">City Break</option>
+          </select>
+        </div>
+
+        <div class="form-group">
+          <p>
+            What would you like to see improved in your travel experiences?
+            <span class="clue">(Check all that apply)</span>
+          </p>
+
+          <label
+            ><input
+              name="prefer"
+              value="better-deals"
+              type="checkbox"
+              class="input-checkbox"
+            />Better deals on flights/hotels</label
+          >
+          <label>
+            <input
+              name="prefer"
+              value="more-sustainable"
+              type="checkbox"
+              class="input-checkbox"
+            />More sustainable options</label
+          >
+          <label
+            ><input
+              name="prefer"
+              value="easier-planning"
+              type="checkbox"
+              class="input-checkbox"
+            />Easier trip planning tools</label
+          >
+          <label
+            ><input
+              name="prefer"
+              value="unique-experiences"
+              type="checkbox"
+              class="input-checkbox"
+            />More unique local experiences</label
+          >
+          <label
+            ><input
+              name="prefer"
+              value="language-support"
+              type="checkbox"
+              class="input-checkbox"
+            />Better language support</label
+          >
+          <label
+            ><input
+              name="prefer"
+              value="safety"
+              type="checkbox"
+              class="input-checkbox"
+            />Improved safety information</label
+          >
+          <label
+            ><input
+              name="prefer"
+              value="flexible-bookings"
+              type="checkbox"
+              class="input-checkbox"
+            />More flexible booking options</label
+          >
+        </div>
+
+        <div class="form-group">
+          <p>Any comments or suggestions for future travel destinations?</p>
+          <textarea
+            id="comments"
+            class="input-textarea"
+            name="comment"
+            placeholder="Enter your comment here..."
+          ></textarea>
+        </div>
+
+        <div class="form-group">
+          <button type="submit" id="submit" class="submit-button">
+            Submit
+          </button>
+        </div>
+      </form>
+    </div>
+  </body>
+</html>
